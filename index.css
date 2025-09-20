@@ -1,0 +1,187 @@
+@font-face {
+  font-family: 'TopSecretFont';  
+  src: url('fonts/TopSecret.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.name {
+  font-family: 'TopSecretFont', sans-serif;
+  color: #e7e6ed;
+  font-size: 40px;
+  margin: 0;
+  padding: 0px;
+  box-sizing: content-box;
+  background:rgb(26, 5, 90);
+  text-align: center;
+}
+
+.nav{
+  color: #ffffff;          
+  background-color: #10047b;  
+  margin-left: -8px;
+  padding: 0px;
+  margin: 0px;
+}
+
+.searchbox{
+  margin-left: 800px;
+  background-color: #ffffff;
+}
+
+.white{
+  color: rgb(17, 6, 92);
+  text-decoration: solid;
+  text-align: center;
+}
+/* Load the HalfMyself font */
+@font-face {
+  font-family: 'HalfMyself';
+  src: url('fonts/HalfMyselfStraight.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.index {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #ffffff;
+  color: #ffffff;
+}
+
+
+/* Apply custom font only to the name */
+
+
+.index .role {
+  background-color: #1a0667;
+  color: #e1e1e1;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  width: fit-content;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 50px;
+}
+
+.index .role:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(255, 255, 255, 0.5);
+
+
+}
+.ahmed {
+  font-family: 'HalfMyself', sans-serif;
+}
+
+.namee {
+  font-size: 32px;
+  color: #003366;
+  font-weight: bold;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background-color: #e0ecff;
+  border-radius: 4px;
+  display: inline-block;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.profile{
+  img {
+  width: 400px;   
+  height: auto;
+  right: 40px;
+ margin-bottom: 30px;
+}
+img {
+  margin-top: -300px;
+  margin-left: 900px;
+                 
+}
+}
+
+.profile {
+  filter: drop-shadow(0 0 15px rgba(0, 0, 150, 0.7));
+  border-radius: 50%; /* ensures image stays round */
+  display: block;
+}
+
+
+
+.about-section {
+  max-width: 600px;
+ 
+  margin-top: -130px;
+  padding:  20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(27, 2, 117, 0.12);
+  text-align: left;
+}
+
+
+.searchbox{
+  padding: 8px 16px;
+  border: 2px solid #10047b;
+  border-radius: 20px;
+  font-size: 18px;
+  color: #10047b;
+  box-shadow: 0 2px 8px rgba(16, 4, 123, 0.08);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+  }
+
+  .searchbox:focus,
+  .searchbox:hover {
+    border-color: #3498db;
+    box-shadow: 0 4px 16px rgba(52, 152, 219, 0.25);
+    background-color: #f0f8ff;
+    color: #10047b;
+    transition: 
+      border-color 0.3s,
+      box-shadow 0.3s,
+      background-color 0.3s,
+      color 0.3s
+  }
+  .hn {
+   margin-bottom: -3px;
+  }
+.searchbox input {
+  border: none;
+  outline: none;
+  background: transparent;
+}
+.learn-more{
+  background-color: #09145b;
+  color: #fff;
+  padding: 12px 28px;
+  font-size: 20px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 247, 247, 0.941);
+  transition: 
+    background 0.3s,
+    color 0.3s,
+    box-shadow 0.3s,
+    transform 0.2s;
+    margin-top: 30px;
+    margin-left:10px;
+
+  }
+
+  .learn-more:hover {
+    background: linear-gradient(90deg, #140664 0%, #140664 100%);
+    color: #e0ecff;
+    box-shadow: 0 8px 24px rgb(244, 244, 245);
+    transform: translateY(-3px) scale(1.04);
+    background: linear-gradient(90deg, #140664 0%, #ffffff 100%);
+    color: #140664;
+  }
+body {
+background: rgba(240, 248, 255, 0.6);
+backdrop-filter: blur(8px);
+}
+
